@@ -6,10 +6,10 @@ Open-source hardware and software resource repository for **Seeed Studio reTermi
 
 ## Repository Structure
 
-This repository is organized as a unified hub for reTerminal Sticky examples, prebuilt firmware, and open-source hardware files. Each directory holds a dedicated category of resources and is populated as releases become available:
-
 | Path | Status | Description |
 | --- | --- | --- |
+| [`AGENTS.md`](AGENTS.md) | Available | Repository guidelines for AI coding agents |
+| [`.agents/skills/sticky-idf-development/SKILL.md`](.agents/skills/sticky-idf-development/SKILL.md) | Available | ESP-IDF v5.4 setup, development, and verification for standalone firmware |
 | [`examples/esp-idf/`](examples/esp-idf/) | Available | ESP-IDF v5.4 shared driver components and official examples (`peripherals`, `dashboard`) |
 | [`examples/arduino/`](examples/arduino/) | Planned | Arduino / PlatformIO libraries and examples |
 | [`examples/esphome/`](examples/esphome/) | Planned | ESPHome YAML configurations |
@@ -34,6 +34,10 @@ This repository is organized as a unified hub for reTerminal Sticky examples, pr
 | Buttons | 3 physical buttons: `POWER / OK / AI` (GPIO4), `UP` (GPIO5), `DOWN` (GPIO6) |
 
 For verified pin assignments and bus sharing notes, see [`examples/esp-idf/peripherals/main/pin_config.h`](examples/esp-idf/peripherals/main/pin_config.h) or [`examples/esp-idf/dashboard/main/pin_config.h`](examples/esp-idf/dashboard/main/pin_config.h). Official schematics and 3D CAD models are available under [`hardware/`](hardware/).
+
+## Working with an AI Agent
+
+Before starting ESP-IDF development with an AI coding agent, have it read [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](.agents/skills/sticky-idf-development/SKILL.md).
 
 ## Quick Start (ESP-IDF)
 

@@ -6,10 +6,10 @@
 
 ## 仓库目录结构
 
-本仓库统一承载 reTerminal Sticky 的软件示例、预编译固件与开源硬件资料，各目录已按模块划分并随资料就绪逐步填充：
-
 | 路径 | 状态 | 说明 |
 | --- | --- | --- |
+| [`AGENTS.md`](AGENTS.md) | 已开放 | AI 编程助手在本仓库中应遵循的开发规范 |
+| [`.agents/skills/sticky-idf-development/SKILL.md`](.agents/skills/sticky-idf-development/SKILL.md) | 已开放 | 基于 ESP-IDF v5.4 的独立固件开发流程，包括环境配置、构建与验证 |
 | [`examples/esp-idf/`](examples/esp-idf/README-ZH.md) | 已开放 | ESP-IDF v5.4 共享驱动组件及官方示例（`peripherals`、`dashboard`） |
 | [`examples/arduino/`](examples/arduino/README-ZH.md) | 规划中 | Arduino / PlatformIO 驱动库与示例 |
 | [`examples/esphome/`](examples/esphome/README-ZH.md) | 规划中 | ESPHome YAML 配置模板 |
@@ -34,6 +34,10 @@
 | 实体按键 | 3 个物理按键：`POWER / OK / AI`（GPIO4）、`UP`（GPIO5）、`DOWN`（GPIO6） |
 
 经过验证的完整引脚分配与总线说明请参考 [`examples/esp-idf/peripherals/main/pin_config.h`](examples/esp-idf/peripherals/main/pin_config.h) 或 [`examples/esp-idf/dashboard/main/pin_config.h`](examples/esp-idf/dashboard/main/pin_config.h)；官方电路原理图与 3D 模型见 [`hardware/`](hardware/README-ZH.md)。
+
+## 使用 AI 编程助手
+
+使用 AI 编程助手进行 ESP-IDF 开发时，请先让助手阅读 [`AGENTS.md`](AGENTS.md) 和 [`SKILL.md`](.agents/skills/sticky-idf-development/SKILL.md)。
 
 ## 快速开始（ESP-IDF）
 
